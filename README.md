@@ -28,7 +28,7 @@ Off-keyboard: training and lifting. Mind + body balance is non-negotiable.
 #### Featured Work
 
 - **[SnDevelopment](https://sndevelopment.dev)** | studio site & catalogue. Premium plugins, setups, and textures for Minecraft servers.
-- **[SnLib]([https://sndevelopment.dev](https://github.com/ValentinTarnovsky/SnLib))** | Common library/core of the Sn plugins: standalone hard-depend plugin for Paper 1.20.4-1.21.8+
+- **[SnLib](https://github.com/ValentinTarnovsky/SnLib)** | Common library/core of the Sn plugins: standalone hard-depend plugin for Paper 1.20.4-1.21.8+
 - **[MCP-MCP](https://github.com/ValentinTarnovsky/MCP-MCP)** | MCP server for Minecraft plugin developers: dependency docs, version checking, project analysis.
 - **Sn Catalogue** | 40+ private plugins powering live networks (economy, proxy infra, custom enchants, events, anti-tamper). Showcase available on request.
 
