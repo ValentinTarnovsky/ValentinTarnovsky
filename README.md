@@ -1,71 +1,55 @@
-<a href="https://sndevelopment.dev"><img src="assets/hero.svg" width="100%" alt="Valentin Tarnovsky, founder of SnDevelopment. Minecraft plugins, desktop apps and developer tools."></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+  <img src="assets/name-light.svg" width="100%" alt="Valentin Tarnovsky">
+</picture>
 
-<p align="center">
-  <a href="https://sndevelopment.dev"><img src="assets/btn-website.svg" height="40" alt="Website"></a>
-  <a href="https://sndevelopment.dev/plugins"><img src="assets/btn-plugins.svg" height="40" alt="Plugins"></a>
-  <a href="https://sndevelopment.dev/docs"><img src="assets/btn-docs.svg" height="40" alt="Docs"></a>
-  <a href="https://sndevelopment.dev/discord"><img src="assets/btn-discord.svg" height="40" alt="Discord"></a>
-  <a href="mailto:tarnovskyvalentin@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
-</p>
+I'm a software engineer in Buenos Aires. I work on AI agent systems, Minecraft networks and desktop software, and I run [SnDevelopment](https://sndevelopment.dev), a studio for Minecraft server plugins.
 
-I'm a self-taught software engineer from Buenos Aires. I run **[SnDevelopment](https://sndevelopment.dev)**, where I build the plugins, proxies and server setups that live Minecraft networks run on, including **[OkiMC](https://okimc.us)**.
+[Email](mailto:tarnovskyvalentin@gmail.com) &nbsp; [Website](https://sndevelopment.dev) &nbsp; [Discord](https://sndevelopment.dev/discord)
 
-Every Sn plugin runs on **[SnLib](https://sndevelopment.dev/docs/snlib)**, my own engine, so a fix in one place reaches all of them. The rest of my week goes into desktop apps, web and tools for working with AI agents.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" width="100%" alt="Contributions in the last year drawn as blocks, private repositories included">
+</picture>
 
-<a href="https://sndevelopment.dev/plugins"><img src="assets/numbers.svg" width="100%" alt="70+ plugins, 690+ releases, 720+ docs pages, 1 engine under all of it"></a>
+## AI engineering
 
-## Featured work
+I design multi-agent workflows that plan, build, audit and release software, and I write the tools that run them.
 
-<p align="center">
-  <a href="https://github.com/ValentinTarnovsky/SnAgentsOS"><img src="assets/card-snagentsos.png" width="49%" alt="SnAgentsOS: a command center for AI coding agents and terminals, on your desktop and your phone"></a>
-  <a href="https://github.com/ValentinTarnovsky/SnLauncher"><img src="assets/card-snlauncher.png" width="49%" alt="SnLauncher: a lightweight launcher for Lunar Client, several clients at once, with a RAM guard"></a>
-</p>
+<a href="https://github.com/ValentinTarnovsky/SnAgentsOS"><img src="assets/snagentsos.webp" width="100%" alt="SnAgentsOS with four consoles open: two Claude Code agents, a Codex review and a PowerShell running tests"></a>
 
-- **[MCP-MCP](https://github.com/ValentinTarnovsky/MCP-MCP)**: MCP server for Minecraft plugin developers: dependency docs, version checks and project analysis. `TypeScript`
-- **[BarMonitor](https://github.com/ValentinTarnovsky/BarMonitor)**: CPU, memory and GPU usage, always visible in the Windows 11 taskbar. `C#`
-- **[ColorLedManager](https://github.com/ValentinTarnovsky/ColorLedManager)**: one color for every RGB light in the PC (ASUS Aura and Corsair), from the Windows tray. `C#`
-- **[MisGastos](https://github.com/ValentinTarnovsky/MisGastos)**: expense tracker for Windows, with iPhone access through a QR code. `JavaScript`
+**[SnAgentsOS](https://github.com/ValentinTarnovsky/SnAgentsOS)** runs Claude Code, Codex and regular terminals side by side. It shows which agent is working, finished or waiting for an answer, and you can reply from the PC or from your phone. Open source, for Windows, macOS and Linux.
 
-## Stack
+**[MCP-MCP](https://github.com/ValentinTarnovsky/MCP-MCP)** is an MCP server that gives coding agents the docs and latest versions of the libraries Minecraft plugins depend on.
+
+## Minecraft networks
+
+I've built more than 100 plugins and shipped over 1,000 releases. They run on live networks, including [OkiMC](https://okimc.us). The Sn plugins share one library, [SnLib](https://sndevelopment.dev/docs/snlib), which handles config, menus, items and storage.
+
+- [SnAntiXray](https://sndevelopment.dev/docs/snantixray) hides ores at the packet level, separately for each player.
+- [SnHolograms](https://sndevelopment.dev/docs/snholograms) sends holograms as packets, so no entity ever exists on the server.
+- [SnCredits](https://sndevelopment.dev/docs/sncredits) keeps every balance and transaction of a network on its Velocity proxy.
+- [SnDiscordLink](https://sndevelopment.dev/docs/sndiscordlink) links accounts across servers that share one database and elect a single Discord bot.
+
+## Desktop software
+
+<a href="https://github.com/ValentinTarnovsky/SnLauncher"><img src="assets/snlauncher.webp" width="400" align="right" alt="SnLauncher home screen with several Minecraft instances and their memory use"></a>
+
+**[SnLauncher](https://github.com/ValentinTarnovsky/SnLauncher)** opens several Lunar Client instances at once, each with its own version, account and memory limit. Written in Rust.
+
+**[MisGastos](https://github.com/ValentinTarnovsky/MisGastos)** tracks expenses on Windows and pairs with an iPhone by QR code.
+
+**[BarMonitor](https://github.com/ValentinTarnovsky/BarMonitor)** keeps CPU, memory and GPU use visible in the Windows 11 taskbar.
+
+**[ColorLedManager](https://github.com/ValentinTarnovsky/ColorLedManager)** sets one color on every ASUS and Corsair light in a PC.
+
+<br clear="both">
+
+## Tools I use
 
 <table>
-  <tr>
-    <td><b>Minecraft</b></td>
-    <td>
-      <img src="assets/stack/openjdk.svg" height="32" alt="Java 21">
-      <img src="assets/stack/paper.svg" height="32" alt="Paper">
-      <img src="assets/stack/folia.svg" height="32" alt="Folia">
-      <img src="assets/stack/velocity.svg" height="32" alt="Velocity">
-      <img src="assets/stack/apachemaven.svg" height="32" alt="Maven">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Web</b></td>
-    <td>
-      <img src="assets/stack/typescript.svg" height="32" alt="TypeScript">
-      <img src="assets/stack/react.svg" height="32" alt="React">
-      <img src="assets/stack/nextdotjs.svg" height="32" alt="Next.js">
-      <img src="assets/stack/nodedotjs.svg" height="32" alt="Node.js">
-      <img src="assets/stack/tailwindcss.svg" height="32" alt="Tailwind CSS">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Desktop</b></td>
-    <td>
-      <img src="assets/stack/rust.svg" height="32" alt="Rust">
-      <img src="assets/stack/tauri.svg" height="32" alt="Tauri">
-      <img src="assets/stack/electron.svg" height="32" alt="Electron">
-      <img src="assets/stack/dotnet.svg" height="32" alt="C# / .NET">
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infra</b></td>
-    <td>
-      <img src="assets/stack/mysql.svg" height="32" alt="MySQL">
-      <img src="assets/stack/redis.svg" height="32" alt="Redis">
-      <img src="assets/stack/linux.svg" height="32" alt="Linux">
-      <img src="assets/stack/pterodactyl.svg" height="32" alt="Pterodactyl">
-      <img src="assets/stack/cloudflareworkers.svg" height="32" alt="Cloudflare Workers">
-    </td>
-  </tr>
+  <tr><td><b>Languages</b></td><td>Java, TypeScript, Rust, C#, Python, SQL</td></tr>
+  <tr><td><b>AI</b></td><td>Claude Code, Codex, MCP, multi-agent orchestration</td></tr>
+  <tr><td><b>Servers and data</b></td><td>Paper, Folia, Velocity, MySQL, Redis, Linux, Cloudflare Workers</td></tr>
+  <tr><td><b>Apps and web</b></td><td>Electron, Tauri, React, Next.js, Node.js</td></tr>
 </table>
